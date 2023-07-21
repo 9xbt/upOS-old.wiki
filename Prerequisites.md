@@ -1,10 +1,27 @@
-### Linux prerequisites
+# Linux prerequisites
 - **make** (to run the build script)
 - **nasm** (to assemble the os)
 - **qemu** (to run the os)
 - **cdrtools** (for making the iso)
 
-### Windows prerequisites
+To install these simply run the shell script for the distro you're using:
+## Debian based distros
+```shell
+sudo apt-get install make
+sudo apt-get install nasm
+sudo apt-get install qemu
+sudo apt-get install cdrtools
+```
+
+## Arch based distros
+```shell
+sudo pacman -S make
+sudo pacman -S nasm
+sudo pacman -S qemu
+sudo pacman -S cdrtools
+```
+
+# Windows prerequisites
 - **nasm** (to assemble the os)
 - **qemu** (to run the os)
 - **cdrtools** (for making the iso)
