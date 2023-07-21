@@ -18,6 +18,7 @@ sudo apt-get install mkisofs
 sudo pacman -S make
 sudo pacman -S nasm
 sudo pacman -S qemu
+# note that if you use pacman you have to get cdrtools which contains mkisofs
 sudo pacman -S cdrtools
 ```
 
