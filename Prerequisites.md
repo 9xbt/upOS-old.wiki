@@ -26,3 +26,6 @@ sudo pacman -S cdrtools
 - **nasm** (to assemble the os)
 - **qemu** (to run the os)
 - **cdrtools** (for making the iso)
+
+Most of these can be found with a Google search.
+(Note: I had to add all of them to the path before I could get it to work, most of them don't do by default.)
