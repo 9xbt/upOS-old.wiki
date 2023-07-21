@@ -2,7 +2,7 @@
 - **make** (to run the build script)
 - **nasm** (to assemble the os)
 - **qemu** (to run the os)
-- **cdrtools** (for making the iso)
+- **mkisofs** (for making the iso)
 
 To install these simply run the shell script for the distro you're using:
 ## Debian based distros
@@ -10,7 +10,7 @@ To install these simply run the shell script for the distro you're using:
 sudo apt-get install make
 sudo apt-get install nasm
 sudo apt-get install qemu
-sudo apt-get install cdrtools
+sudo apt-get install mkisofs
 ```
 
 ## Arch based distros
