@@ -6,7 +6,7 @@ Before you can build it, you should set up a Makefile script. It should look lik
 
 ```Makefile
 all:
-        make build
+	make build
 	qemu-system-x86_64 -cdrom kernel.iso
 
 build:
