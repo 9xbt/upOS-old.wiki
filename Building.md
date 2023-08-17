@@ -1,5 +1,5 @@
 # Building
-Building iDOS requires a script, it's not included with the repo because it can vary from computer to computer.
+Building upOS requires a script, it's not included with the repo because it can vary from computer to computer.
 
 # Building on Linux
 Before you can build it, you should set up a Makefile script. It should look like this:
